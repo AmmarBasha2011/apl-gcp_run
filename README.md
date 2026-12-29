@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة gcp_run للغة APL
 
 كلاود رن. كلمات عربية للغة APL تلف حزمة Python الحقيقية `google.cloud.run_v2`.
